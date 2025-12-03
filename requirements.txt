@@ -1,15 +1,17 @@
-Flask>=2.0.1
+# Core dependencies
 numpy>=1.21.0
 Pillow>=8.2.0
+
+# GUI
+PyQt5>=5.15.0
+
+# OpenGL for 3D preview
 PyOpenGL>=3.1.5
 PyOpenGL_accelerate>=3.1.5
+
+# AI/ML for Stable Diffusion
 torch>=2.0.0
-torchvision>=0.15.0
-matplotlib>=3.4.2
-requests>=2.25.1
-opencv-python>=4.5.1.48
 diffusers>=0.21.0
 transformers>=4.35.0
 accelerate>=0.20.0
 safetensors>=0.3.0
-PyQt5>=5.15.0
